@@ -1,0 +1,121 @@
+.appointment-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    background-color: #ffffff;
+    border: 1px solid #dce6df;
+    border-radius: 16px;
+    padding: 20px 24px;
+    margin-bottom: 16px;
+    box-shadow: 0 4px 16px #193c2e06;
+    transition: 0.2s ease;
+}
+
+.appointment-item:hover {
+    box-shadow: 0 6px 20px #193c2e12;
+    transform: translateY(-2px);
+}
+
+.appointment-item > .row {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    min-width: 0;
+}
+
+/* Date number */
+
+.appointment-item > .row > h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 64px;
+    height: 64px;
+    flex-shrink: 0;
+    background-color: #e8f0e9;
+    color: #285c46;
+    font-size: 28px;
+    font-weight: 700;
+    border-radius: 12px;
+    margin: 0;
+}
+
+/* Appointment details */
+
+.appointment-item .column {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    min-width: 0;
+}
+
+.appointment-item .column h1 {
+    color: #193c2e;
+    font-size: 17px;
+    font-weight: 600;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.appointment-item .column p {
+    color: #718078;
+    font-size: 13px;
+    font-weight: 400;
+    margin: 0;
+}
+
+/* Important button */
+
+.appointment-item-button {
+    background-color: #fff8e7;
+    border: 1px solid #f0dfb5;
+    color: #a77925;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+
+/* Future starred class */
+
+.appointment-item-starred {
+    background-color: #e8b44f;
+    color: #ffffff;
+    border-color: #e8b44f;
+}
+
+/* Responsive styling */
+
+@media screen and (max-width: 768px) {
+    .appointment-item {
+        padding: 16px;
+        gap: 10px;
+    }
+
+    .appointment-item > .row {
+        gap: 12px;
+    }
+
+    .appointment-item > .row > h1 {
+        width: 48px;
+        height: 48px;
+        font-size: 22px;
+    }
+
+    .appointment-item .column h1 {
+        font-size: 14px;
+    }
+
+    .appointment-item .column p {
+        font-size: 11px;
+    }
+
+    .appointment-item button {
+        padding: 8px 12px;
+    }
+}
