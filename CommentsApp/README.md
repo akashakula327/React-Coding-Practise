@@ -1,16 +1,57 @@
-# React + Vite
+﻿# CommentsApp
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## Description
+A comments app for posting, liking, and deleting comments.
 
-Currently, two official plugins are available:
+## Features
+- Add comments with a name and message
+- Display each comment with the author's name and initial
+- Like or unlike individual comments
+- Delete comments and view the current comment count
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+- React (Vite)
+- Class components
+- CSS
+- Lucide React for like and delete icons
+- uuid for unique comment IDs
 
-## React Compiler
+## How to Run
+```bash
+cd CommentsApp
+npm install
+npm run dev
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Open the local URL printed by Vite.
 
-## Expanding the Oxlint configuration
+## Project Structure
+```
+CommentsApp/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   │   ├── CommentsApp/
+│   │   │   ├── index.jsx
+│   │   │   └── index.css
+│   │   └── CommentItem/
+│   │       ├── index.jsx
+│   │       └── index.css
+│   ├── App.jsx
+│   ├── main.jsx
+│   ├── App.css
+│   └── index.css
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Key Concepts
+- Component composition and passing comment data and callbacks through props
+- Class component state management with `setState`
+- Controlled form inputs that clear after submission
+- List rendering and like-state updates with `map`
+- Removing comments with `filter` and deriving the count from the list length
+- Applying a CSS class based on whether a comment is liked
