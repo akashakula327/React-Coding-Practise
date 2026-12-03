@@ -1,0 +1,110 @@
+.comment-item-container {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 16px;
+    transition: box-shadow 0.2s ease;
+}
+
+.comment-item-container:hover {
+    box-shadow: 0 4px 16px #0f172a08;
+}
+
+.comment-item-container .row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.profile {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    font-weight: 600;
+    color: #ffffff;
+    text-transform: uppercase;
+    flex-shrink: 0;
+}
+
+.comment-item-container h2 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1e293b;
+    margin: 0;
+}
+
+.comment-item-container .row p {
+    font-size: 12px;
+    color: #94a3b8;
+    margin: 0;
+}
+
+.comment {
+    color: #475569;
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 10px 0 18px 56px;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+/* Like and Delete alignment */
+
+.comment-item-container > div:last-child {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Like button */
+
+.comment-item-container button {
+    background-color: transparent;
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+    color: #64748b;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    transition: 0.2s ease;
+}
+
+.comment-item-container button:hover {
+    background-color: #eff6ff;
+    color: #2563eb;
+}
+
+.comment-item-container button.liked {
+    color: #2563eb;
+    background-color: #eff6ff;
+}
+
+.comment-item-container button.liked svg {
+    fill: #dbeafe;
+}
+
+/* Delete icon */
+
+.comment-item-container > div:last-child > svg {
+    width: 20px;
+    height: 20px;
+    color: #94a3b8;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.comment-item-container > div:last-child > svg:hover {
+    color: #ef4444;
+    transform: scale(1.1);
+}
+
+.comment-item-container button svg {
+    width: 20px;
+    height: 20px;
+}
