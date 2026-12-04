@@ -1,0 +1,126 @@
+/* Individual summary card container */
+
+.summary-container > .summary-container {
+    min-width: 0;
+    width: 100%;
+}
+
+/* Common styling for all three cards */
+
+.balance-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 160px;
+    padding: 24px;
+    border-radius: 18px;
+    border: 1px solid transparent;
+    transition: 0.25s ease;
+    overflow: hidden;
+}
+
+.balance-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px #17255410;
+}
+
+.balance-card h2 {
+    color: #64748b;
+    font-size: 15px;
+    font-weight: 500;
+    margin: 12px 0;
+}
+
+.balance-card h1 {
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Balance card */
+
+.summary-container[id="1"] .balance-card {
+    background-color: #eef2ff;
+    border-color: #c7d2fe;
+}
+
+.summary-container[id="1"] h1 {
+    color: #4f46e5;
+}
+
+/* Income card */
+
+.summary-container[id="2"] .balance-card {
+    background-color: #ecfdf5;
+    border-color: #a7f3d0;
+}
+
+.summary-container[id="2"] h1 {
+    color: #059669;
+}
+
+/* Expenses card */
+
+.summary-container[id="3"] .balance-card {
+    background-color: #fff1f2;
+    border-color: #fecdd3;
+}
+
+.summary-container[id="3"] h1 {
+    color: #e11d48;
+}
+
+/* Decorative icon container */
+
+.balance-card::before {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+/* Balance icon */
+
+.summary-container[id="1"] .balance-card::before {
+    content: "₹";
+    color: #4f46e5;
+}
+
+/* Income icon */
+
+.summary-container[id="2"] .balance-card::before {
+    content: "↙";
+    color: #059669;
+}
+
+/* Expense icon */
+
+.summary-container[id="3"] .balance-card::before {
+    content: "↗";
+    color: #e11d48;
+}
+
+/* Responsive styling */
+
+@media screen and (max-width: 768px) {
+    .balance-card {
+        padding: 16px;
+        min-height: 140px;
+    }
+
+    .balance-card h1 {
+        font-size: 23px;
+    }
+
+    .balance-card h2 {
+        font-size: 12px;
+    }
+}

@@ -1,0 +1,136 @@
+.transaction-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 18px 10px;
+    border-bottom: 1px solid #e2e8f0;
+    transition: background-color 0.2s ease;
+}
+
+.transaction-item:hover {
+    background-color: #f8fafc;
+    border-radius: 10px;
+}
+
+.transaction-item:last-child {
+    border-bottom: none;
+}
+
+/* Transaction details container */
+
+.transaction-item > div {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+/* Transaction title */
+
+.transaction-item > div > h2:first-child {
+    color: #172554;
+    font-size: 15px;
+    font-weight: 600;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Transaction type */
+
+.transaction-item p {
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: capitalize;
+    margin: 0;
+}
+
+/* Transaction amount */
+
+.transaction-item > div > h2:last-child {
+    color: #172554;
+    font-size: 16px;
+    font-weight: 700;
+    margin: 3px 0 0;
+}
+
+/* Common button styling */
+
+.transaction-item button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s ease;
+    flex-shrink: 0;
+}
+
+/* First button — transaction icon */
+
+.transaction-item > button:first-child {
+    background-color: #eef2ff;
+    color: #4f46e5;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+/* Last button — delete */
+
+.transaction-item-delete {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    background-color: #fff1f2;
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 600;
+}
+/* Optional income styles */
+
+.income-amount {
+    color: #059669 !important;
+}
+
+.income-icon {
+    background-color: #ecfdf5 !important;
+    color: #059669 !important;
+}
+
+/* Optional expense styles */
+
+.expense-amount {
+    color: #e11d48 !important;
+}
+
+.expense-icon {
+    background-color: #fff1f2 !important;
+    color: #e11d48 !important;
+}
+
+/* Responsive design */
+
+@media screen and (max-width: 480px) {
+    .transaction-item {
+        gap: 10px;
+        padding: 14px 4px;
+    }
+
+    .transaction-item > button:first-child {
+        width: 36px;
+        height: 36px;
+    }
+
+    .transaction-item > div > h2:first-child {
+        font-size: 14px;
+    }
+
+    .transaction-item > div > h2:last-child {
+        font-size: 14px;
+    }
+}
