@@ -1,0 +1,179 @@
+.result-container {
+    width: 100%;
+    max-width: 450px;
+    padding: 24px;
+    margin: 0 auto;
+    border-radius: 24px;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+/* Winning background */
+
+.win-container {
+    background-color: #ddf2ed;
+}
+
+/* Losing background */
+
+.lose-container {
+    background-color: #fce7ef;
+}
+
+/* Emoji circle */
+
+.result-emoji-container {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    background-color: #ffffff;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 16px;
+}
+
+.result-emoji {
+    font-size: 42px;
+}
+
+/* Result heading */
+
+.result-heading {
+    font-size: 24px;
+    font-weight: 800;
+    margin: 0 0 12px;
+}
+
+.win-container .result-heading {
+    color: #166534;
+}
+
+.lose-container .result-heading {
+    color: #ab3158;
+}
+
+/* Description */
+
+.result-description {
+    font-size: 15px;
+    font-weight: 500;
+    margin: 0 0 16px;
+}
+
+.win-container .result-description {
+    color: #477461;
+}
+
+.lose-container .result-description {
+    color: #9f5670;
+}
+
+/* White score container */
+
+.final-score-container {
+    background-color: #ffffff;
+    width: 100%;
+    padding: 16px;
+    border-radius: 14px;
+    margin-bottom: 14px;
+}
+
+.final-score-label {
+    font-size: 12px;
+    font-weight: 600;
+    margin: 0 0 10px;
+}
+
+.win-container .final-score-label {
+    color: #477461;
+}
+
+.lose-container .final-score-label {
+    color: #9f5670;
+}
+
+/* Score value */
+
+.final-score {
+    font-size: 28px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.win-container .final-score {
+    color: #166534;
+}
+
+.lose-container .final-score {
+    color: #ab3158;
+}
+
+/* Play Again button */
+
+.play-again-button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 14px;
+
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 800;
+
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.win-container .play-again-button {
+    background-color: #166534;
+}
+
+.lose-container .play-again-button {
+    background-color: #7047eb;
+}
+
+/* Hover effects */
+
+.win-container .play-again-button:hover {
+    background-color: #14532d;
+}
+
+.lose-container .play-again-button:hover {
+    background-color: #5b35d6;
+}
+
+.play-again-button:active {
+    transform: scale(0.97);
+}
+
+/* Mobile responsive styling */
+
+@media screen and (max-width: 600px) {
+    .result-container {
+        max-width: 350px;
+        padding: 16px;
+    }
+
+    .result-heading {
+        font-size: 22px;
+    }
+
+    .result-description {
+        font-size: 13px;
+    }
+
+    .result-emoji-container {
+        height: 80px;
+        width: 80px;
+    }
+
+    .result-emoji {
+        font-size: 34px;
+    }
+}

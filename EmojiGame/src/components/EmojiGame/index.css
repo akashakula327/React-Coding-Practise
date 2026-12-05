@@ -1,0 +1,181 @@
+.game-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+    margin-bottom: 30px;
+    margin-top: 20px;
+    gap: 12px;
+}
+
+.game-label {
+    color: #7047eb;
+
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 2px;
+
+    padding: 8px 16px;
+    border-radius: 30px;
+}
+
+.game-heading {
+    font-size: 44px;
+  
+    letter-spacing: -1.5px;
+    color: #292044;
+    line-height: 1.2;
+}
+
+.game-description {
+    font-size: 16px;
+    font-weight: 600;
+    color: #75678e;
+    line-height: 1.6;
+}
+
+@media screen and (max-width: 600px) {
+    .game-heading {
+        font-size: 30px;
+    }
+
+    .game-description {
+        font-size: 14px;
+    }
+}
+
+.score-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+
+    max-width: 850px;
+    margin: 25px auto 0;
+    padding: 0 20px;
+}
+
+.score-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    background-color: #ffffff;
+    border: 1px solid #e7dff7;
+    border-radius: 20px;
+    padding: 22px;
+
+    box-shadow: 0 5px 18px rgba(112, 71, 235, 0.08);
+}
+
+.score-icon-container {
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    flex-shrink: 0;
+}
+
+.current-score-icon {
+    background-color: #eee8ff;
+    color: #7047eb;
+}
+
+.best-score-icon {
+    background-color: #fff1cc;
+    color: #b67c16;
+}
+
+.score-icon {
+    width: 28px;
+    height: 28px;
+}
+
+.score-details {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.score-label {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #75678e;
+}
+
+.score-value {
+    font-size: 36px;
+    line-height: 1;
+    color: #292044;
+}
+
+.maximum-score {
+    font-size: 17px;
+    font-weight: 700;
+    color: #9e91bc;
+}
+
+@media screen and (max-width: 600px) {
+    .score-container {
+        gap: 10px;
+    }
+
+    .score-card {
+        padding: 12px;
+        gap: 8px;
+    }
+
+    .score-icon-container {
+        width: 36px;
+        height: 36px;
+        border-radius: 10px;
+    }
+
+    .score-icon {
+        width: 20px;
+        height: 20px;
+    }
+
+    .score-label {
+        font-size: 9px;
+        letter-spacing: 0;
+    }
+
+    .score-value {
+        font-size: 26px;
+    }
+
+    .maximum-score {
+        font-size: 12px;
+    }
+}
+
+
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+
+    width: 100%;
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.result-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
